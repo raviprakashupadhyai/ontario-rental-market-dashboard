@@ -3,9 +3,9 @@
 An interactive Power BI dashboard comparing two-bedroom apartment rents,
 vacancy rates, and rental supply across five Ontario metro areas.
 
-![Ontario Rental Market Dashboard preview](dashboard-preview.png)
+![Ontario Rental Market Dashboard](./Dashboard.png)
 
-[Download the Power BI report](Ontario_Rental_Market_Dashboard.pbix)
+[Open the Power BI report](./Ontario%20Rental.pbix)
 
 ## What I built
 
