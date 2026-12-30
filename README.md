@@ -16,6 +16,7 @@ vacancy rates, and rental supply across five Ontario metro areas.
   five-market comparison visible.
 - Used DAX to calculate the asking-to-paid rent gap where both estimates
   are available.
+- Built a Metro Detail drill-through page that lets viewers open a selected market's historical rent, vacancy, and rental supply trends from the comparison table.
 
 ## Key finding
 
@@ -30,5 +31,5 @@ Among the five markets, Toronto had the highest average asking rent
 
 ## Opening and refreshing
 
-Open the PBIX in Power BI Desktop. To refresh the report, update the
-Statistics Canada CSV path and the CMHC workbook folder path in Power Query.
+Open the PBIX in Power BI Desktop. To refresh the report, update the Statistics Canada CSV path and the CMHC workbook folder path in Power Query.
+To explore a metro area, right-click its name in the comparison table and select **Drill through → Metro Detail**. Use the back arrow to return to the dashboard.
